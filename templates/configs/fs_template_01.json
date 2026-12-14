@@ -1,0 +1,20 @@
+{
+  "name": {
+    "x": 602,
+    "y": 600,
+    "width": 1300,
+    "height": 160,
+    "font_file": "segoeuiz.ttf",
+    "font_size": 80,
+    "min_font_size": 48,
+    "color": "#1EA9E1",
+    "align": "left"
+  },
+  "qr": {
+    "x": 1640,
+    "y": 1056,
+    "size": 220,
+    "heading": "Certificate of Attendance",
+    "foreground": "#19377B"
+  }
+}

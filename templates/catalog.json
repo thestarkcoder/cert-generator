@@ -1,0 +1,14 @@
+{
+  "templates": [
+    {
+      "name": "Canva appreciation",
+      "image": "images\\canva_template.png",
+      "config": "configs\\canva_template.json"
+    },
+    {
+      "name": "Food Safety attendance (DOST)",
+      "image": "images\\fs_template_01.png",
+      "config": "configs\\fs_template_01.json"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": {
+    "x": 497,
+    "y": 620,
+    "width": 966,
+    "height": 160,
+    "font_file": "georgiab.ttf",
+    "font_size": 96,
+    "min_font_size": 48,
+    "color": "#0E3F0E",
+    "align": "center"
+  },
+  "qr": {
+    "x": 1620,
+    "y": 560,
+    "size": 300,
+    "heading": "Certificate of Appreciation"
+  }
+}

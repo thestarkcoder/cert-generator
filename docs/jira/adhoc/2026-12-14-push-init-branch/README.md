@@ -1,34 +1,37 @@
-# Push the `init` branch
+# Push the certificate generator project
 
 ## Task
-- **Request:** Commit and push the task note on `init`.
-- **Scope:** Record the verified branch outcome in the public repository.
+- **Request:** Push the project to branch `init`.
+- **Scope:** Publish source, tests, documentation, and templates; exclude generated certificates and real attendee data.
 - **Environment:** `thestarkcoder/cert-generator`
 - **Ticket:** n/a
-- **Status:** Done.
+- **Status:** In progress; project files restored and validated.
 
 ## Analysis
-- **2026-12-14 PHT:** GitHub CLI identity was verified as `thestarkcoder`.
-- Local `init` and remote `origin/init` both point to `481462b2cf8b7291e6ab726a6eac74fa95fcc541`.
+- **2026-12-14 PHT:** The project snapshot was recovered from the local Git stash.
+- The sample attendee CSV has five rows and uses reserved email domains.
+- No generated certificate-output paths or high-confidence credential files are present in the project change set.
 
 ## Root cause
-- n/a
+- **Confirmed:** Project source and documentation were saved in the local Git stash, not present in the working tree.
 
 ## Plan
-1. Commit this sanitized task note.
-2. Push the `init` branch and verify the remote.
+1. Run the project test suite and review the publishable file set.
+2. Commit and push the project to `init`.
+3. Verify the remote branch.
 
 ## Implementation
-- The sanitized task note was committed and pushed to `init`; the remote ref was verified to match the local branch.
+- Restored project files without dropping the stash.
+- Full test suite passed: 129 tests.
 
 ## Issues
 - n/a
 
 ## Decisions
-- **2026-12-14, Francis:** Approved publishing the sanitized task outcome to the public repository.
+- **2026-12-14, Francis:** Explicitly requested that the project be pushed to branch `init`.
 
 ## Next steps
-- n/a
+- Commit the reviewed project files, push `init`, and verify the remote ref.
 
 ## References
 - Repository: `thestarkcoder/cert-generator`
