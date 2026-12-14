@@ -1,6 +1,6 @@
 # Handoff: Certificate Generator (by theStarkCoder)
 
-**Handoff date:** 2026-12-14, 18:45 PHT. **Owner:** Francis Alcala.
+**Handoff date:** 2026-12-14, 19:07 PHT. **Owner:** Francis Alcala.
 **Full context:** [README.md](README.md). This page gives you only what you need to start.
 
 ## State in one paragraph
@@ -12,16 +12,16 @@ certificate has a plain-text QR code. **Email is optional** (off by default) and
 through **Gmail** (App Password) or any **SMTP server**; it's tested only against a fake
 server. The seminar date always opens as today. `dist\CertGen.exe` was rebuilt at 13:05,
 and 129 tests pass. Both reviews and two
-simplification passes are done. Source and project docs are maintained in
-`thestarkcoder/cert-generator`, branch `init`. Generated certificates and real attendee data
-remain excluded. Commits and pushes require Francis's explicit request.
+simplification passes are done. The project is at `C:\git\others\cert-generator` and is
+maintained in `thestarkcoder/cert-generator`, branch `init`. Generated certificates and real
+attendee data remain excluded. Commits and pushes require Francis's explicit request.
 
 ## Do this first
 
 1. Confirm the baseline. Expect `129 passed`.
 
    ```powershell
-   Set-Location 'C:\git\validate\other_projects\cert-generator'
+   Set-Location 'C:\git\others\cert-generator'
    .\.venv\Scripts\python -m pytest -q
    ```
 
@@ -78,7 +78,7 @@ remain excluded. Commits and pushes require Francis's explicit request.
 Paste this into a new session:
 
 > Resume the Certificate Generator project at
-> `C:\git\validate\other_projects\cert-generator`. Read `docs\HANDOFF.md`, then
+> `C:\git\others\cert-generator`. Read `docs\HANDOFF.md`, then
 > `docs\README.md`. Run the test suite to confirm 129 tests pass. Then ask me what to work
 > on next. Commit or push only if I explicitly ask. Don't send email or touch real attendee data.
 

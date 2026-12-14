@@ -17,7 +17,7 @@ PyInstaller 6.22, pytest 9.
 
 ## Global Constraints
 
-- Project root: `C:\git\validate\other_projects\cert-generator`. All paths below are relative
+- Project root: `C:\git\others\cert-generator`. All paths below are relative
   to it.
 - Not a git repository. **No commits.** Francis commits manually. Each task ends with a
   passing test run instead of a commit.

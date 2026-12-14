@@ -306,10 +306,10 @@ from a backup and reconcile later attempts against the Sent folder before resumi
 ### Set up and run from source
 
 In PowerShell, open the project root. On the development PC, it's
-`C:\git\validate\other_projects\cert-generator`; use your own source folder on another PC.
+`C:\git\others\cert-generator`; use your own source folder on another PC.
 
 ```powershell
-Set-Location 'C:\git\validate\other_projects\cert-generator'
+Set-Location 'C:\git\others\cert-generator'
 python --version
 python -c "import tkinter, venv; print('Python GUI and virtual environment support available')"
 python -m pip --version

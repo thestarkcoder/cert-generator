@@ -2,7 +2,7 @@
 
 Resume entry point for a new session. For a short start-here page, read
 [HANDOFF.md](HANDOFF.md). This file has the full context. All times are Philippine Time
-(PHT, UTC+8). Last updated 2026-12-14, 18:45 PHT.
+(PHT, UTC+8). Last updated 2026-12-14, 19:07 PHT.
 
 ## Task
 
@@ -11,6 +11,7 @@ Resume entry point for a new session. For a short start-here page, read
   holds the certificate details. Optionally, it emails each attendee their certificate.
 - **Owner:** Francis Alcala. This is a personal side project, not Validate infrastructure.
 - **Users:** Francis and non-technical organizing staff on company-managed Windows PCs.
+- **Project folder:** `C:\git\others\cert-generator`.
 - **GitHub repository:** `thestarkcoder/cert-generator`, branch `init`. Source and project
   docs are checked in; commits and pushes require Francis's explicit request.
 - **Ticket:** n/a.
@@ -183,7 +184,7 @@ Resume entry point for a new session. For a short start-here page, read
 ### Resume commands
 
 ```powershell
-Set-Location 'C:\git\validate\other_projects\cert-generator'
+Set-Location 'C:\git\others\cert-generator'
 .\.venv\Scripts\python -m pytest -q                        # expect 129 passed
 .\.venv\Scripts\python -m pytest -q tests\test_output.py   # one file
 $env:PYTHONPATH = "src"; .\.venv\Scripts\python -m certgen  # run from source

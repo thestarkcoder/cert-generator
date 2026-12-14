@@ -1,4 +1,4 @@
-# SDD ledger — plan: C:\git\validate\other_projects\cert-generator\docs\superpowers\plans\2026-12-10-cert-generator.md
+# SDD ledger — plan: C:\git\others\cert-generator\docs\superpowers\plans\2026-12-10-cert-generator.md
 Setup: Ruling: no git repo, so no worktree, no commits, no task-start/task-done scripts; tests run directly and ledger lines appended by hand — Francis forbids commits; plan Global Constraints say no commits — cost if wrong: no per-task diff range for review (reviewer reads files instead).
 Pre-flight: T4 consumes make_qr_image (T3) — match. T5 consumes load_template/render_certificate/RenderError (T4), build_qr_text (T3) — match. T6 consumes slugify (T5), is_valid_email (T2), RowResult (T5) — match. T7 consumes SendLog (T6), read_manifest (T5) — match. T8 consumes load_config/load_attendees/generate_batch — match.
 Task 1: complete (no commits; tests: pytest tests/test_config.py -> 13 passed). Ruling: added tests test_missing_template_image_rejected and test_invalid_json_rejected beyond the plan — staff-facing errors from a bad config — cost if wrong: none.
